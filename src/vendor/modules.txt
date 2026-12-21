@@ -1,4 +1,4 @@
-# code.cloudfoundry.org/go-diodes v0.0.0-20261217075806-5f2e4bd63609
+# code.cloudfoundry.org/go-diodes v0.0.0-20261221082353-1e414c78ddba
 ## explicit; go 1.26.7
 code.cloudfoundry.org/go-diodes
 # code.cloudfoundry.org/go-envstruct v1.7.0
@@ -98,7 +98,7 @@ github.com/nats-io/nkeys
 # github.com/nats-io/nuid v1.0.1
 ## explicit
 github.com/nats-io/nuid
-# github.com/onsi/ginkgo/v2 v2.38.0
+# github.com/onsi/ginkgo/v2 v2.39.1
 ## explicit; go 1.26.7
 github.com/onsi/ginkgo/v2
 github.com/onsi/ginkgo/v2/config
@@ -115,6 +115,7 @@ github.com/onsi/ginkgo/v2/ginkgo/run
 github.com/onsi/ginkgo/v2/ginkgo/unfocus
 github.com/onsi/ginkgo/v2/ginkgo/watch
 github.com/onsi/ginkgo/v2/internal
+github.com/onsi/ginkgo/v2/internal/focusfailures
 github.com/onsi/ginkgo/v2/internal/global
 github.com/onsi/ginkgo/v2/internal/interrupt_handler
 github.com/onsi/ginkgo/v2/internal/parallel_support
@@ -122,7 +123,7 @@ github.com/onsi/ginkgo/v2/internal/reporters
 github.com/onsi/ginkgo/v2/internal/testingtproxy
 github.com/onsi/ginkgo/v2/reporters
 github.com/onsi/ginkgo/v2/types
-# github.com/onsi/gomega v1.46.0
+# github.com/onsi/gomega v1.47.1
 ## explicit; go 1.26.7
 github.com/onsi/gomega
 github.com/onsi/gomega/format
